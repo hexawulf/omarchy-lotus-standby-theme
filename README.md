@@ -9,7 +9,7 @@ Lotus Standby is a dark theme for [Omarchy Linux](https://omarchy.org/) 4.6. The
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-95D3D2?style=flat-square&labelColor=0D1C24)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-799ED0?style=flat-square&labelColor=0D1C24)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Pixel%20Art-82A570?style=flat-square&labelColor=0D1C24)](#fastfetch-layout)
-[![4K Intro and Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-E7C679?style=flat-square&labelColor=0D1C24)](#4k-lantern-intro-and-loop)
+[![4K Intro](https://img.shields.io/badge/Wallpaper-4K%20Intro-E7C679?style=flat-square&labelColor=0D1C24)](#4k-lantern-intro)
 [![MIT License](https://img.shields.io/badge/License-MIT-8C9B9E?style=flat-square&labelColor=0D1C24)](LICENSE)
 
 </div>
@@ -43,35 +43,15 @@ It does not know if they are lost. It only knows that the pond gets dark, and th
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### 4K lantern intro and loop
+### 4K lantern intro
 
 On login or a theme switch, the 3840x2160 video (`24 fps`, `6.25 seconds`, no audio, `4.4 MB`) opens on the dark pond with the lantern off. Warm amber light wakes inside the closed red paper lantern. The glow spreads across the open palm, the worn chest, and the blank head, then settles onto the lit wallpaper.
 
-The same 3840x2160 video powers both the boot intro and the live wallpaper loop. Wallpaper 2 (`backgrounds/02-lotus-standby-lantern-off.jpeg`) shows the same scene with the lantern off. You can [turn the animated wallpaper off or on](#disable-or-enable-the-animated-wallpaper) with one command.
+The intro plays once. Then the lantern stays lit on the still wallpaper. Wallpaper 2 (`backgrounds/02-lotus-standby-lantern-off.jpeg`) shows the same scene with the lantern off.
 
 ### Palette card
 
 ![Lotus Standby palette card](screenshots/palette.png)
-
-## Disable or enable the animated wallpaper
-
-Copy one of these commands into a terminal. You do not need to download anything first.
-
-**Off** (show the still wallpaper):
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
-```
-
-**On** (play the animated wallpaper again):
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
-```
-
-The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
-
-**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a GeForce RTX 2080 Ti desktop, the card drew about 90 W with the loop and about 50 W with the still. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ## Color palette
 
@@ -127,7 +107,7 @@ Primary text reaches `11.54:1` on the canvas (WCAG 2.1 AAA). Selected text reach
 
 This repository contains zero denied executable root files (`*.lua`, `alacritty.toml`, `foot.ini`, `ghostty.conf`, `kitty.conf`, `vscode.json`) and zero shell or Python scripts. Omarchy 4.6 generates every app config directly from `colors.toml`.
 
-A Marketplace install copies only the core files (`colors.toml`, `backgrounds/`, `backgrounds/intros/`, `backgrounds/loops/`, `preview.png`, `README.md`, and `LICENSE`). Those files render the complete dark theme on their own. Optional Ghostty and Fastfetch data files live in `extras/`, and all helper scripts live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras).
+A Marketplace install copies only the core files (`colors.toml`, `backgrounds/`, `backgrounds/intros/`, `preview.png`, `README.md`, and `LICENSE`). Those files render the complete dark theme on their own. Optional Ghostty and Fastfetch data files live in `extras/`, and all helper scripts live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras).
 
 | Path | Content |
 |---|---|
@@ -138,7 +118,6 @@ A Marketplace install copies only the core files (`colors.toml`, `backgrounds/`,
 | `backgrounds/01-lotus-standby.jpeg` | 4K wallpaper with the lantern lit, 3840x2160 (4:4:4 JPEG) |
 | `backgrounds/02-lotus-standby-lantern-off.jpeg` | 4K wallpaper showing the same scene with the lantern off, 3840x2160 |
 | `backgrounds/intros/01-lotus-standby.mp4` | 4K lantern-waking intro, 3840x2160, 24 fps, 6.25 seconds, no audio |
-| `backgrounds/loops/01-lotus-standby.mp4` | Same 4K lantern-waking video used as the live wallpaper loop |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/lotus-standby` | Standalone Ghostty 16-color theme matching `colors.toml` 1:1 |
 | `extras/fastfetch/` | Full and compact lantern-and-hand pixel-art Fastfetch layouts (data only) |
@@ -211,9 +190,9 @@ For smaller terminals or half-screen laptop windows (61 columns by 18 rows), add
 
 The script saves your prior layout as `default.jsonc` and restores it when you switch to a theme without a custom layout.
 
-### Animated intro and loop
+### Animated intro
 
-Omarchy plays `backgrounds/intros/01-lotus-standby.mp4` automatically on login and theme switches, then hands off to `backgrounds/loops/01-lotus-standby.mp4`. You do not need an extra install step.
+Omarchy plays `backgrounds/intros/01-lotus-standby.mp4` automatically on login and theme switches, then shows the lit wallpaper. You do not need an extra install step.
 
 To replace the lantern intro with a 60 fps camera zoom intro instead, run `render-intro.sh` (requires `ffmpeg`):
 
