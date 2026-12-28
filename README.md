@@ -2,7 +2,7 @@
 
 # Lotus Standby — 荷燈待歸
 
-Lotus Standby is a dark theme for [Omarchy Linux](https://omarchy.org/) 4.6. The windows have the color of the pond, the accent is the paint of the machine, and the cursor is the light of the lantern.
+A dark pond-teal theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a scene of an old garden machine and a paper lantern at dusk. It includes a 4K lantern intro, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-CE834B?style=flat-square&labelColor=0D1C24)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark%20Pond-F9D295?style=flat-square&labelColor=0D1C24)](#color-palette)
@@ -16,9 +16,7 @@ Lotus Standby is a dark theme for [Omarchy Linux](https://omarchy.org/) 4.6. The
 
 ![Lotus Standby on a live Omarchy desktop with Neovim, Fastfetch, and btop](screenshots/desktop-hero.png)
 
-![4K lantern waking intro preview](screenshots/intro-preview.webp)
-
-## Story
+## The light stays on
 
 The Chinese name 荷燈待歸 means that a lotus lantern waits for someone to come home.
 
@@ -27,15 +25,6 @@ An old garden machine kneels in a lotus pond at dusk. Its orange paint is worn, 
 The gardeners left many years ago. Nobody told the machine to stop, so it went into standby. It wakes once each evening. It sets a paper lantern on a small wooden raft and lights it. In Taiwan, people float water lanterns to show lost souls the way. The machine learned this from the gardeners.
 
 It does not know if they are lost. It only knows that the pond gets dark, and that somebody could be looking for the way home. The lantern floats, and the light stays on. The machine holds one hand open above the water. The note in its log is the same every night: light on, nobody yet, try again tomorrow.
-
-## The light
-
-| Part of the scene | UI role | Hex |
-|---|---|---|
-| Lantern flame | Terminal cursor and active border glow | `#F9D295` |
-| Machine paint | Primary accent | `#CE834B` |
-| Pond water | Main window canvas | `#13252E` |
-| Lotus petal | Magenta | `#DF8DBC` |
 
 ## Gallery
 
@@ -49,11 +38,24 @@ On login or a theme switch, the 3840x2160 video (`24 fps`, `6.25 seconds`, no au
 
 The intro plays once. Then the lantern stays lit on the still wallpaper. Wallpaper 2 (`backgrounds/02-lotus-standby-lantern-off.jpeg`) shows the same scene with the lantern off.
 
+| 4K lantern intro (plays once) | Wallpaper 2, with the lantern off |
+|---|---|
+| <img src="screenshots/intro-preview.webp" width="400" alt="4K lantern intro preview"> | <img src="backgrounds/02-lotus-standby-lantern-off.jpeg" width="400" alt="The same pond scene with the lantern off"> |
+
 ### Palette card
 
 ![Lotus Standby palette card](screenshots/palette.png)
 
 ## Color palette
+
+The windows have the color of the pond, the accent is the paint of the machine, and the cursor is the light of the lantern.
+
+| Part of the scene | UI role | Hex |
+|---|---|---|
+| Lantern flame | Terminal cursor and active border glow | `#F9D295` |
+| Machine paint | Primary accent | `#CE834B` |
+| Pond water | Main window canvas | `#13252E` |
+| Lotus petal | Magenta | `#DF8DBC` |
 
 Two colors are exact pigments sampled from the picture: the primary accent (`#CE834B`, machine paint) and the terminal cursor (`#F9D295`, lantern flame).
 
