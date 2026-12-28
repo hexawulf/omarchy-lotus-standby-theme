@@ -1,0 +1,24 @@
+# Lotus Standby, standalone Ghostty theme
+background = #13252E
+foreground = #E2DCCF
+cursor-color = #F9D295
+cursor-text = #13252E
+selection-background = #284650
+selection-foreground = #F4EBDB
+split-divider-color = #3C565A
+palette = 0=#1B323C
+palette = 1=#FE7E5E
+palette = 2=#82A570
+palette = 3=#E7C679
+palette = 4=#799ED0
+palette = 5=#DF8DBC
+palette = 6=#95D3D2
+palette = 7=#C9CFCB
+palette = 8=#8C9B9E
+palette = 9=#FEA286
+palette = 10=#93B685
+palette = 11=#F9DB96
+palette = 12=#8DAEDD
+palette = 13=#F4A4CF
+palette = 14=#ABE8E4
+palette = 15=#EFE8DA

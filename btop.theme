@@ -1,0 +1,97 @@
+# Lotus Standby (荷燈待歸) — btop dark theme
+# Deep teal dusk pond canvas, warm parchment ink, lantern amber,
+# lotus leaf green, and dusk-sky blue telemetry gradients.
+
+# Main background
+theme[main_bg]="#13252E"
+
+# Main text color
+theme[main_fg]="#E2DCCF"
+
+# Title color for boxes
+theme[title]="#A9B6B8"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#CE834B"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#284650"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#F4EBDB"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#8C9B9E"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#A9B6B8"
+
+# Background color of the percentage meters
+theme[meter_bg]="#0D1C24"
+
+# Misc colors for processes box
+theme[proc_misc]="#95D3D2"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#CE834B"
+theme[mem_box]="#95D3D2"
+theme[net_box]="#799ED0"
+theme[proc_box]="#E7C679"
+
+# Box divider line and small boxes line color
+theme[div_line]="#3C565A"
+
+# Temperature graph color (green -> yellow -> red)
+theme[temp_start]="#82A570"
+theme[temp_mid]="#E7C679"
+theme[temp_end]="#FE7E5E"
+
+# CPU graph colors (cyan -> blue -> magenta)
+theme[cpu_start]="#95D3D2"
+theme[cpu_mid]="#799ED0"
+theme[cpu_end]="#DF8DBC"
+
+# Mem/Disk free meter (green -> cyan -> blue)
+theme[free_start]="#82A570"
+theme[free_mid]="#95D3D2"
+theme[free_end]="#799ED0"
+
+# Mem/Disk cached meter (blue -> magenta -> yellow)
+theme[cached_start]="#799ED0"
+theme[cached_mid]="#DF8DBC"
+theme[cached_end]="#E7C679"
+
+# Mem/Disk available meter (bright green -> bright cyan -> bright blue)
+theme[available_start]="#93B685"
+theme[available_mid]="#ABE8E4"
+theme[available_end]="#8DAEDD"
+
+# Mem/Disk used meter (yellow -> orange -> red)
+theme[used_start]="#E7C679"
+theme[used_mid]="#DE8F55"
+theme[used_end]="#FE7E5E"
+
+# Download graph colors (cyan -> blue -> magenta)
+theme[download_start]="#95D3D2"
+theme[download_mid]="#799ED0"
+theme[download_end]="#DF8DBC"
+
+# Upload graph colors (brown -> orange -> yellow)
+theme[upload_start]="#B58A68"
+theme[upload_mid]="#DE8F55"
+theme[upload_end]="#E7C679"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#95D3D2"
+theme[process_mid]="#E7C679"
+theme[process_end]="#FE7E5E"
+
+# Graph gradient colors (deep pond through teal, blue, machine paint, and lantern light)
+theme[gradient_color_0]="#13252E"
+theme[gradient_color_1]="#1B323C"
+theme[gradient_color_2]="#284650"
+theme[gradient_color_3]="#3C565A"
+theme[gradient_color_4]="#95D3D2"
+theme[gradient_color_5]="#799ED0"
+theme[gradient_color_6]="#CE834B"
+theme[gradient_color_7]="#F9D295"

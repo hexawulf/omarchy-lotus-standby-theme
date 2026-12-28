@@ -1,0 +1,42 @@
+# Lotus Standby / 荷燈待歸
+# Dark theme for Omarchy 4.6
+# Lantern light on a dusk pond
+mode = "dark"
+
+accent = "#CE834B"
+selection = "#284650"
+selection_foreground = "#F4EBDB"
+muted = "#8C9B9E"
+
+hyprland_active_border = "rgba(F9D295ee) rgba(CE834Bee) 45deg"
+hyprland_inactive_border = "rgba(3C565Acc)"
+
+background = "#13252E"
+dark_background = "#0D1C24"
+darker_background = "#09151B"
+lighter_background = "#1B323C"
+
+foreground = "#E2DCCF"
+dark_foreground = "#8C9B9E"
+light_foreground = "#A9B6B8"
+bright_foreground = "#EFE8DA"
+
+red = "#FE7E5E"
+yellow = "#E7C679"
+orange = "#DE8F55"
+green = "#82A570"
+cyan = "#95D3D2"
+blue = "#799ED0"
+magenta = "#DF8DBC"
+brown = "#B58A68"
+
+bright_red = "#FEA286"
+bright_yellow = "#F9DB96"
+bright_green = "#93B685"
+bright_cyan = "#ABE8E4"
+bright_blue = "#8DAEDD"
+bright_magenta = "#F4A4CF"
+
+icon_mark = "#CE834B"
+splash_accent = "#CE834B"
+splash_foreground = "#E2DCCF"
