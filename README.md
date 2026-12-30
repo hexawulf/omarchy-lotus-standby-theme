@@ -2,14 +2,14 @@
 
 # Lotus Standby — 荷燈待歸
 
-A dark pond-teal theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a scene of an old garden machine and a paper lantern at dusk. It includes a 4K lantern intro, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
+A dark pond-teal theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a scene of an old garden machine and a paper lantern at dusk. It includes a 4K intro and loop, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-CE834B?style=flat-square&labelColor=0D1C24)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark%20Pond-F9D295?style=flat-square&labelColor=0D1C24)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-95D3D2?style=flat-square&labelColor=0D1C24)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-799ED0?style=flat-square&labelColor=0D1C24)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Pixel%20Art-82A570?style=flat-square&labelColor=0D1C24)](#fastfetch-layout)
-[![4K Intro](https://img.shields.io/badge/Wallpaper-4K%20Intro-E7C679?style=flat-square&labelColor=0D1C24)](#4k-lantern-intro)
+[![4K Intro and Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-E7C679?style=flat-square&labelColor=0D1C24)](#4k-lantern-intro-and-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-8C9B9E?style=flat-square&labelColor=0D1C24)](LICENSE)
 
 </div>
@@ -32,19 +32,39 @@ It does not know if they are lost. It only knows that the pond gets dark, and th
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### 4K lantern intro
+### 4K lantern intro and loop
 
-On login or a theme switch, the 3840x2160 video (`24 fps`, `6.25 seconds`, no audio, `4.4 MB`) opens on the dark pond with the lantern off. Warm amber light wakes inside the closed red paper lantern. The glow spreads across the open palm, the worn chest, and the blank head, then settles onto the lit wallpaper.
+On login or a theme switch, the 3840x2160 intro (`24 fps`, `6.25 seconds`, no audio, `4.4 MB`) opens on the dark pond with the lantern off. Warm amber light wakes inside the closed red paper lantern. The glow spreads across the open palm, the worn chest, and the blank head, then settles onto the lit wallpaper.
 
-The intro plays once. Then the lantern stays lit on the still wallpaper. Wallpaper 2 (`backgrounds/02-lotus-standby-lantern-off.jpeg`) shows the same scene with the lantern off.
+The intro hands off to a 3840x2160 animated loop (`24 fps`, `8.0 seconds`, no audio, `4.8 MB`). The lantern stays lit while thin ripples expand on the water, the amber reflection shimmers, the lotus leaves sway, and the blank head nods gently. The left side stays calm behind open windows. Wallpaper 2 (`backgrounds/02-lotus-standby-lantern-off.jpeg`) shows the same scene with the lantern off. You can [turn the animated wallpaper off or on](#disable-or-enable-the-animated-wallpaper) with one command.
 
-| 4K lantern intro (plays once) | Wallpaper 2, with the lantern off |
+| 4K lantern intro (plays once) | 4K pond loop (plays continuously) |
 |---|---|
-| <img src="screenshots/intro-preview.webp" width="400" alt="4K lantern intro preview"> | <img src="backgrounds/02-lotus-standby-lantern-off.jpeg" width="400" alt="The same pond scene with the lantern off"> |
+| <img src="screenshots/intro-preview.webp" width="400" alt="4K lantern intro preview"> | <img src="screenshots/loop-preview.webp" width="400" alt="4K animated pond loop preview"> |
 
 ### Palette card
 
 ![Lotus Standby palette card](screenshots/palette.png)
+
+## Disable or enable the animated wallpaper
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a GeForce RTX 2080 Ti desktop, the card drew about 90 W with the loop and about 50 W with the still. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ## Color palette
 
@@ -109,7 +129,7 @@ Primary text reaches `11.54:1` on the canvas (WCAG 2.1 AAA). Selected text reach
 
 This repository contains zero denied executable root files (`*.lua`, `alacritty.toml`, `foot.ini`, `ghostty.conf`, `kitty.conf`, `vscode.json`) and zero shell or Python scripts. Omarchy 4.6 generates every app config directly from `colors.toml`.
 
-A Marketplace install copies only the core files (`colors.toml`, `backgrounds/`, `backgrounds/intros/`, `preview.png`, `README.md`, and `LICENSE`). Those files render the complete dark theme on their own. Optional Ghostty and Fastfetch data files live in `extras/`, and all helper scripts live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras).
+A Marketplace install copies only the core files (`colors.toml`, `backgrounds/`, `backgrounds/intros/`, `backgrounds/loops/`, `preview.png`, `README.md`, and `LICENSE`). Those files render the complete dark theme on their own. Optional Ghostty and Fastfetch data files live in `extras/`, and all helper scripts live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras).
 
 | Path | Content |
 |---|---|
@@ -120,10 +140,11 @@ A Marketplace install copies only the core files (`colors.toml`, `backgrounds/`,
 | `backgrounds/01-lotus-standby.jpeg` | 4K wallpaper with the lantern lit, 3840x2160 (4:4:4 JPEG) |
 | `backgrounds/02-lotus-standby-lantern-off.jpeg` | 4K wallpaper showing the same scene with the lantern off, 3840x2160 |
 | `backgrounds/intros/01-lotus-standby.mp4` | 4K lantern-waking intro, 3840x2160, 24 fps, 6.25 seconds, no audio |
+| `backgrounds/loops/01-lotus-standby.mp4` | 4K animated pond loop, 3840x2160, 24 fps, 8.0 seconds, no audio |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/lotus-standby` | Standalone Ghostty 16-color theme matching `colors.toml` 1:1 |
 | `extras/fastfetch/` | Full and compact lantern-and-hand pixel-art Fastfetch layouts (data only) |
-| `screenshots/` | Desktop hero, coding, tiled workflow, intro WebP preview, and palette card |
+| `screenshots/` | Desktop hero, coding, tiled workflow, intro and loop WebP previews, and palette card |
 
 ## Installation
 
@@ -192,9 +213,9 @@ For smaller terminals or half-screen laptop windows (61 columns by 18 rows), add
 
 The script saves your prior layout as `default.jsonc` and restores it when you switch to a theme without a custom layout.
 
-### Animated intro
+### Animated intro and loop
 
-Omarchy plays `backgrounds/intros/01-lotus-standby.mp4` automatically on login and theme switches, then shows the lit wallpaper. You do not need an extra install step.
+Omarchy plays `backgrounds/intros/01-lotus-standby.mp4` automatically on login and theme switches, then hands off to `backgrounds/loops/01-lotus-standby.mp4`. You do not need an extra install step.
 
 To replace the lantern intro with a 60 fps camera zoom intro instead, run `render-intro.sh` (requires `ffmpeg`):
 
@@ -213,7 +234,7 @@ To disable all Omarchy boot and theme intros, run `omarchy theme bg intro disabl
 
 ## Credits and license
 
-Google Veo 3.1 generated the 1080p lantern-waking clip from the wallpapers. Local scripts composited it onto the 4K Lanczos wallpapers with optical-flow landing and still-area restoration.
+Google Veo 3.1 generated the 1080p lantern-waking intro and pond-loop clips from the wallpapers. Local scripts composited them onto the 4K Lanczos wallpapers with optical-flow landing and still-area restoration.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org/), [Ghostty](https://ghostty.org/), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch).
 
