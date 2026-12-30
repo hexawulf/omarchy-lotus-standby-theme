@@ -36,7 +36,7 @@ It does not know if they are lost. It only knows that the pond gets dark, and th
 
 ### 4K lantern intro and loop
 
-On login or a theme switch, the 3840x2160 intro (`24 fps`, `7.75 seconds`, no audio, `6.1 MB`) opens on the dark pond with the machine asleep in standby. Its blank head bows low, and both hands rest on its knees. The machine wakes with a gentle head lift and reaches low across the water. One fingertip touches the flat dark top rim of the lantern. Warm amber light blooms smoothly through the closed red paper, then the open hand settles above the lantern onto the lit wallpaper.
+On login or a theme switch, the 3840x2160 intro (`24 fps`, `8.0 seconds`, no audio, `6.1 MB`) opens on the dark pond with the machine asleep in standby. Its blank head bows low, and both hands rest on its knees. It stays still for more than one second. Then the machine lifts its head and reaches across the water. One fingertip touches the flat dark top rim of the lantern. Warm amber light blooms smoothly through the closed red paper, then the open hand settles above the lantern onto the lit wallpaper.
 
 The intro hands off to a 3840x2160 animated loop (`24 fps`, `8.0 seconds`, no audio, `4.8 MB`). The lantern stays lit while thin ripples expand on the water, the amber reflection shimmers, the lotus leaves sway, and the blank head nods gently. The left side stays calm behind open windows. Wallpaper 2 (`backgrounds/02-lotus-standby-lantern-off.jpeg`) shows the same scene with the lantern off. You can [turn the animated wallpaper off or on](#disable-or-enable-the-animated-wallpaper) with one command.
 
@@ -141,7 +141,7 @@ A Marketplace install copies only the core files (`colors.toml`, `backgrounds/`,
 | `chromium.theme` | Browser frame RGB (`13,28,36`) matching `dark_background` |
 | `backgrounds/01-lotus-standby.jpeg` | 4K wallpaper with the lantern lit, 3840x2160 (4:4:4 JPEG) |
 | `backgrounds/02-lotus-standby-lantern-off.jpeg` | 4K wallpaper showing the same scene with the lantern off, 3840x2160 |
-| `backgrounds/intros/01-lotus-standby.mp4` | 4K standby wake-up and touch intro, 3840x2160, 24 fps, 7.75 seconds, no audio |
+| `backgrounds/intros/01-lotus-standby.mp4` | 4K standby wake-up and touch intro, 3840x2160, 24 fps, 8.0 seconds, no audio |
 | `backgrounds/loops/01-lotus-standby.mp4` | 4K animated pond loop, 3840x2160, 24 fps, 8.0 seconds, no audio |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/lotus-standby` | Standalone Ghostty 16-color theme matching `colors.toml` 1:1 |
